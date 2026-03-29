@@ -1,0 +1,80 @@
+resume_text,job_role,selected
+"Python, SQL, Data Analysis, Excel, Statistics, Machine Learning",Data Analyst,Yes
+"Python, Pandas, NumPy, Data Visualization, Tableau, SQL",Data Analyst,Yes
+"SQL, Excel, Data Analysis, Power BI, Statistics",Data Analyst,Yes
+"Python, Machine Learning, Data Analysis, Scikit-learn, SQL",Data Analyst,Yes
+"Data Analysis, Excel, SQL, Reporting, Statistics, Python",Data Analyst,Yes
+"Python, Deep Learning, NLP, TensorFlow, Data Analysis, SQL",Data Analyst,Yes
+"SQL, Tableau, Excel, Data Analysis, Business Intelligence",Data Analyst,Yes
+"Python, Pandas, SQL, Data Cleaning, Visualization, Statistics",Data Analyst,Yes
+"R, Statistics, Data Analysis, SQL, Excel, Visualization",Data Analyst,Yes
+"Python, SQL, Excel, Data Analysis, Power BI, Reporting",Data Analyst,Yes
+"HTML, CSS, JavaScript, React, Node.js, MongoDB",Web Developer,Yes
+"HTML, CSS, JavaScript, Bootstrap, jQuery, PHP",Web Developer,Yes
+"React, JavaScript, HTML, CSS, REST API, Git",Web Developer,Yes
+"HTML, CSS, JavaScript, Vue.js, Node.js, MySQL",Web Developer,Yes
+"JavaScript, TypeScript, React, HTML, CSS, Express",Web Developer,Yes
+"HTML, CSS, PHP, MySQL, JavaScript, Bootstrap",Web Developer,Yes
+"Angular, JavaScript, HTML, CSS, Node.js, MongoDB",Web Developer,Yes
+"HTML, CSS, JavaScript, WordPress, PHP, MySQL",Web Developer,Yes
+"React, Redux, JavaScript, HTML, CSS, REST API",Web Developer,Yes
+"HTML, CSS, JavaScript, Node.js, Express, MongoDB",Web Developer,Yes
+"Java, Spring Boot, REST API, MySQL, Hibernate, Maven",Java Developer,Yes
+"Java, OOP, Spring, MySQL, REST API, Git",Java Developer,Yes
+"Java, Spring Boot, Microservices, MySQL, Docker, REST API",Java Developer,Yes
+"Java, Hibernate, Spring MVC, MySQL, Maven, JUnit",Java Developer,Yes
+"Java, Spring Boot, REST API, PostgreSQL, Git, Maven",Java Developer,Yes
+"Python, Django, REST API, PostgreSQL, Git, Docker",Python Developer,Yes
+"Python, Flask, REST API, MySQL, SQLAlchemy, Git",Python Developer,Yes
+"Python, Django, PostgreSQL, REST API, Celery, Redis",Python Developer,Yes
+"Python, FastAPI, PostgreSQL, Docker, Git, REST API",Python Developer,Yes
+"Python, Flask, MySQL, REST API, Git, Linux",Python Developer,Yes
+"Cooking, Baking, Food Preparation, Kitchen Management",Data Analyst,No
+"Painting, Drawing, Sketching, Color Theory, Art",Data Analyst,No
+"Dancing, Choreography, Music, Performance",Data Analyst,No
+"Gardening, Planting, Landscaping, Horticulture",Data Analyst,No
+"Driving, Vehicle Maintenance, Logistics",Data Analyst,No
+"Cooking, Baking, Food Preparation, Kitchen Management",Web Developer,No
+"Painting, Drawing, Sketching, Art, Design",Web Developer,No
+"Dancing, Choreography, Music, Performance",Web Developer,No
+"Gardening, Planting, Landscaping, Horticulture",Web Developer,No
+"Driving, Vehicle Maintenance, Logistics, Transport",Web Developer,No
+"Cooking, Baking, Food Preparation, Kitchen Management",Java Developer,No
+"Painting, Drawing, Sketching, Art, Color Theory",Java Developer,No
+"Dancing, Choreography, Music, Performance, Stage",Java Developer,No
+"Gardening, Planting, Landscaping, Horticulture",Java Developer,No
+"Driving, Vehicle Maintenance, Logistics, Transport",Java Developer,No
+"Excel, Word, PowerPoint, Data Entry, Typing",Data Analyst,No
+"Customer Service, Communication, Sales, Marketing",Data Analyst,No
+"Excel, Word, PowerPoint, Data Entry, Typing",Web Developer,No
+"Customer Service, Communication, Sales, Marketing",Web Developer,No
+"Accounting, Tally, GST, Bookkeeping, Finance",Data Analyst,No
+"HTML, CSS, Cooking, Painting, JavaScript",Data Analyst,No
+"Python, Cooking, SQL, Gardening, Dancing",Web Developer,No
+"Java, Painting, Spring, Cooking, MySQL",Python Developer,No
+"Python, SQL, Cooking, Painting, Data Analysis",Java Developer,No
+"React, HTML, Cooking, CSS, Gardening",Java Developer,No
+"Python, SQL, Data Analysis, Tableau",Data Analyst,Yes
+"HTML, CSS, JavaScript, React",Web Developer,Yes
+"Java, Spring Boot, MySQL, REST API",Java Developer,Yes
+"Python, Flask, MySQL, REST API",Python Developer,Yes
+"SQL, Excel, Data Analysis, Power BI",Data Analyst,Yes
+"JavaScript, HTML, CSS, Node.js",Web Developer,Yes
+"Java, OOP, MySQL, Git",Java Developer,Yes
+"Python, Django, PostgreSQL, Git",Python Developer,Yes
+"Python, Pandas, NumPy, SQL",Data Analyst,Yes
+"HTML, CSS, Bootstrap, JavaScript",Web Developer,Yes
+"Java, Spring, REST API, Maven",Java Developer,Yes
+"Python, Flask, REST API, Git",Python Developer,Yes
+"Data Analysis, SQL, Python, Visualization",Data Analyst,Yes
+"React, JavaScript, CSS, HTML",Web Developer,Yes
+"Java, Hibernate, MySQL, Spring",Java Developer,Yes
+"Python, FastAPI, Docker, Git",Python Developer,Yes
+"Cooking, Painting, Dancing, Gardening",Python Developer,No
+"Driving, Accounting, Sales, Marketing",Python Developer,No
+"Excel, Word, Customer Service, Typing",Python Developer,No
+"Cooking, Painting, Dancing, Gardening",Java Developer,No
+"Driving, Accounting, Tally, Bookkeeping",Data Analyst,No
+"Customer Service, Sales, Marketing, Communication",Web Developer,No
+"Excel, Word, PowerPoint, Typing, Data Entry",Java Developer,No
+"Accounting, Finance, Tally, GST, Bookkeeping",Web Developer,No

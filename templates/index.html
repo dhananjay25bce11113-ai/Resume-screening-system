@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Resume Screening System</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-brand">
+        <span class="nav-icon">📄</span>
+        <span>Resume Screener</span>
+    </div>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle dark mode">
+        <span id="themeIcon">🌙</span>
+    </button>
+</nav>
+
+<div class="page-wrapper">
+
+    <div class="page-header">
+        <h1>Resume Screening System</h1>
+        <p>Paste your resume, pick a job role, and get instant AI-powered feedback</p>
+    </div>
+
+    <div class="main-layout">
+
+        <!-- Left: Input -->
+        <div class="input-panel">
+
+            <div class="card">
+                <div class="card-title">Analyze Resume</div>
+
+                <div class="form-group">
+                    <label for="resume">Resume Text / Skills</label>
+                    <textarea id="resume" rows="8"
+                        placeholder="e.g. Python, SQL, Data Analysis, Pandas, Excel, Tableau, Machine Learning..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Target Job Role</label>
+                    <select id="role">
+                        <option value="" disabled selected>-- Select a Job Role --</option>
+                        <option value="Data Analyst">Data Analyst</option>
+                        <option value="Web Developer">Web Developer</option>
+                        <option value="Java Developer">Java Developer</option>
+                        <option value="Python Developer">Python Developer</option>
+                    </select>
+                </div>
+
+                <button class="btn-primary" id="checkBtn" onclick="checkResume()">
+                    Analyze Resume
+                </button>
+            </div>
+
+            <div class="card compare-card-input">
+                <div class="card-title">Compare Two Roles</div>
+                <p class="card-sub">See which role your resume fits better</p>
+
+                <div class="compare-selects">
+                    <div class="form-group">
+                        <label for="role1">Role 1</label>
+                        <select id="role1">
+                            <option value="" disabled selected>-- Select --</option>
+                            <option value="Data Analyst">Data Analyst</option>
+                            <option value="Web Developer">Web Developer</option>
+                            <option value="Java Developer">Java Developer</option>
+                            <option value="Python Developer">Python Developer</option>
+                        </select>
+                    </div>
+                    <div class="vs-badge">vs</div>
+                    <div class="form-group">
+                        <label for="role2">Role 2</label>
+                        <select id="role2">
+                            <option value="" disabled selected>-- Select --</option>
+                            <option value="Data Analyst">Data Analyst</option>
+                            <option value="Web Developer">Web Developer</option>
+                            <option value="Java Developer">Java Developer</option>
+                            <option value="Python Developer">Python Developer</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button class="btn-secondary" id="compareBtn" onclick="compareRoles()">
+                    Compare Roles
+                </button>
+
+                <div id="compareResult" style="display:none;">
+                    <div class="compare-grid">
+                        <div class="compare-col" id="compareCard1"></div>
+                        <div class="compare-col" id="compareCard2"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Right: Results -->
+        <div class="result-panel">
+
+            <div class="card result-card" id="resultSection" style="display:none;">
+
+                <div class="card-title">Screening Result</div>
+
+                <!-- Decision banner -->
+                <div class="decision-banner" id="decisionBanner">
+                    <span id="decisionIcon">—</span>
+                    <div>
+                        <div id="resDecision" class="decision-text">—</div>
+                        <div id="resRole" class="decision-role">—</div>
+                    </div>
+                </div>
+
+                <!-- Score section -->
+                <div class="score-section">
+                    <div class="score-label-row">
+                        <span class="score-label">Match Score</span>
+                        <span id="resScore" class="score-value">—</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressBar"></div>
+                    </div>
+                </div>
+
+                <!-- Stats row -->
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <div class="stat-label">Strength</div>
+                        <div id="resStrength" class="stat-value">—</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Length</div>
+                        <div id="resLength" class="stat-value">—</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Words</div>
+                        <div id="resWordCount" class="stat-value">—</div>
+                    </div>
+                </div>
+
+                <!-- Feedback -->
+                <div class="feedback-box" id="resFeedback"></div>
+
+                <!-- Skill breakdown -->
+                <div class="skills-grid">
+                    <div class="skills-col">
+                        <div class="skills-col-header matched-header">✅ Matched Skills</div>
+                        <div id="matchedSkills" class="tag-container"></div>
+                    </div>
+                    <div class="skills-col">
+                        <div class="skills-col-header missing-header">❌ Missing Skills</div>
+                        <div id="missingSkills" class="tag-container"></div>
+                    </div>
+                </div>
+
+                <!-- Highlighted preview -->
+                <div id="highlightSection" style="display:none;">
+                    <div class="section-label">🔍 Resume Preview — matched keywords highlighted</div>
+                    <div id="highlightedResume" class="highlight-box"></div>
+                </div>
+
+                <!-- Suggestions -->
+                <div id="tipsSection" style="display:none;">
+                    <div class="section-label">💡 Suggestions</div>
+                    <ul id="tipsList" class="tips-list"></ul>
+                </div>
+
+            </div>
+
+            <!-- Placeholder shown before first analysis -->
+            <div class="card placeholder-card" id="placeholderCard">
+                <div class="placeholder-icon">🎯</div>
+                <div class="placeholder-text">Your results will appear here</div>
+                <div class="placeholder-sub">Fill in your resume and select a job role to get started</div>
+            </div>
+
+            <!-- Static tips -->
+            <div class="card tips-static-card">
+                <div class="card-title">General Resume Tips</div>
+                <ul class="tips-list">
+                    <li>Add relevant technical skills for the role you're applying to</li>
+                    <li>Use clear keywords that match the job description</li>
+                    <li>Keep your skills section concise and specific</li>
+                    <li>Include tools and technologies you've actually used</li>
+                    <li>Avoid listing unrelated skills for a technical role</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
